@@ -67,6 +67,14 @@ def main():
         for object in drawable:
             object.draw(screen)
 
+        # Shoot Asteroids
+        for asteroid in asteroids:
+            for shot in shots:
+                if shot.collides_with(asteroid):
+                    log_event("asteroid_shot")
+                    asteroid.split()
+                    shot.kill()
+
         # Floop the pig
         pygame.display.flip()
         # Tick rate
