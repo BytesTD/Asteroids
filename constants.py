@@ -11,6 +11,7 @@ PLAYER_SPEED = 200
 # Shooting information
 PLAYER_SHOOT_SPEED = 500
 SHOT_RADIUS = 5
+PLAYER_SHOOT_COOLDOWN_SECONDS = 0.3
 
 
 # Asteroid information
